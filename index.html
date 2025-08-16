@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Prediction App</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+    <link rel="stylesheet" href="styles/responsive.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="app-header">
+        <h1><i class="fas fa-cloud-sun"></i> Weather Forecast</h1>
+        <p>Get real-time weather information for any city</p>
+      </header>
+
+      <main class="main-content">
+        <div class="search-section">
+          <div class="search-container">
+            <input
+              type="text"
+              id="cityInput"
+              placeholder="Enter city name..."
+              class="search-input"
+            />
+            <button id="searchBtn" class="search-btn">
+              <i class="fas fa-search"></i>
+            </button>
+          </div>
+          <div id="errorMessage" class="error-message"></div>
+        </div>
+
+        <div id="loadingSpinner" class="loading-spinner">
+          <i class="fas fa-spinner fa-spin"></i>
+          <p>Getting weather data...</p>
+        </div>
+
+        <div id="weatherDisplay" class="weather-display">
+          <div class="weather-card">
+            <div class="weather-header">
+              <div class="location-info">
+                <h2 id="cityName"></h2>
+                <p id="countryName"></p>
+              </div>
+              <div class="weather-icon">
+                <img id="weatherIcon" src="" alt="Weather Icon" />
+              </div>
+            </div>
+
+            <div class="weather-main">
+              <div class="temperature">
+                <span id="currentTemp"></span>
+                <span class="temp-unit">°C</span>
+              </div>
+              <div class="weather-description">
+                <p id="weatherDesc"></p>
+              </div>
+            </div>
+
+            <div class="weather-details">
+              <div class="detail-item">
+                <i class="fas fa-eye"></i>
+                <span class="detail-label">Feels like</span>
+                <span id="feelsLike"></span>
+              </div>
+              <div class="detail-item">
+                <i class="fas fa-tint"></i>
+                <span class="detail-label">Humidity</span>
+                <span id="humidity"></span>
+              </div>
+              <div class="detail-item">
+                <i class="fas fa-wind"></i>
+                <span class="detail-label">Wind Speed</span>
+                <span id="windSpeed"></span>
+              </div>
+              <div class="detail-item">
+                <i class="fas fa-thermometer-half"></i>
+                <span class="detail-label">Pressure</span>
+                <span id="pressure"></span>
+              </div>
+              <div class="detail-item">
+                <i class="fas fa-eye"></i>
+                <span class="detail-label">Visibility</span>
+                <span id="visibility"></span>
+              </div>
+              <div class="detail-item">
+                <i class="fas fa-sun"></i>
+                <span class="detail-label">UV Index</span>
+                <span id="uvIndex">N/A</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="app-footer">
+        <p>&copy; 2025 Weather Forecast App. Powered by OpenWeatherMap</p>
+      </footer>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/weatherAPI.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

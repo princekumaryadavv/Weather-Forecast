@@ -1,0 +1,231 @@
+/* Responsive Design */
+
+/* Tablet Styles */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .app-header h1 {
+        font-size: 2rem;
+    }
+    
+    .app-header p {
+        font-size: 1rem;
+    }
+    
+    .search-container {
+        max-width: 100%;
+    }
+    
+    .weather-card {
+        padding: 20px;
+    }
+    
+    .weather-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .location-info h2 {
+        font-size: 1.5rem;
+    }
+    
+    .temperature {
+        font-size: 3rem;
+    }
+    
+    .weather-details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .detail-item {
+        padding: 12px;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .app-header {
+        margin-bottom: 20px;
+    }
+    
+    .app-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .search-input {
+        padding: 12px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .search-btn {
+        padding: 12px 15px;
+    }
+    
+    .weather-card {
+        padding: 15px;
+        border-radius: 15px;
+    }
+    
+    .weather-header {
+        margin-bottom: 20px;
+        padding-bottom: 15px;
+    }
+    
+    .location-info h2 {
+        font-size: 1.3rem;
+    }
+    
+    .weather-icon img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .temperature {
+        font-size: 2.5rem;
+    }
+    
+    .temp-unit {
+        font-size: 1.5rem;
+    }
+    
+    .weather-description p {
+        font-size: 1.1rem;
+    }
+    
+    .detail-item {
+        padding: 10px;
+        border-radius: 8px;
+    }
+    
+    .detail-item i {
+        font-size: 1rem;
+        margin-right: 10px;
+    }
+    
+    .detail-label {
+        font-size: 0.8rem;
+    }
+    
+    .detail-item span:last-child {
+        font-size: 0.9rem;
+    }
+    
+    .app-footer {
+        margin-top: 20px;
+        font-size: 0.8rem;
+    }
+}
+
+/* Large Screen Styles */
+@media (min-width: 1200px) {
+    .weather-details {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .weather-card {
+        padding: 40px;
+    }
+    
+    .temperature {
+        font-size: 5rem;
+    }
+}
+
+/* Landscape Mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+    .container {
+        padding: 10px 20px;
+    }
+    
+    .app-header {
+        margin-bottom: 15px;
+    }
+    
+    .app-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .weather-header {
+        flex-direction: row;
+        text-align: left;
+    }
+    
+    .weather-main {
+        margin-bottom: 20px;
+    }
+    
+    .temperature {
+        font-size: 2.5rem;
+    }
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .weather-icon img {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+}
+
+/* Print Styles */
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .search-section,
+    .app-footer {
+        display: none;
+    }
+    
+    .weather-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+}
+
+/* Dark mode support (if user prefers dark mode) */
+@media (prefers-color-scheme: dark) {
+    body {
+        background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+    }
+    
+    .weather-card {
+        background: rgba(52, 73, 94, 0.95);
+        color: #ecf0f1;
+    }
+    
+    .location-info h2 {
+        color: #ecf0f1;
+    }
+    
+    .location-info p {
+        color: #bdc3c7;
+    }
+    
+    .weather-description p {
+        color: #bdc3c7;
+    }
+    
+    .detail-item {
+        background: linear-gradient(135deg, #34495e 0%, #2c3e50 100%);
+        color: #ecf0f1;
+    }
+    
+    .detail-label {
+        color: #bdc3c7;
+    }
+    
+    .detail-item span:last-child {
+        color: #ecf0f1;
+    }
+}
